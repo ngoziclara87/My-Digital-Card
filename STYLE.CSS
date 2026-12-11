@@ -1,0 +1,21 @@
+body{background-color: lightblue; font-family: Arial, Helvetica, sans-serif;}
+card{background-color: white; max-width: 400px; margin: auto; padding: 25px; border-radius: 12px;text-align: center;}
+
+h1 {
+color: blue;
+}
+
+h2 {
+    color: blueviolet;
+}
+
+h3 {
+color: rgb(238, 130, 130);
+}
+
+h4{
+    color:rgb(255, 174, 0) 
+}
+
+
+
